@@ -1,0 +1,21 @@
+﻿l_simp_chinese:
+ # v0.73.130: the saucy scenes game rule
+ rule_goh_saucy_scenes:0 "天地诸神：香艳场景"
+ setting_goh_saucy_scenes_off:0 "关闭"
+ setting_goh_saucy_scenes_off_desc:0 "众神的夜晚与次日清晨，写得温情而含蓄。"
+ setting_goh_saucy_scenes_on:0 "开启"
+ setting_goh_saucy_scenes_on_desc:0 "众神的夜晚与次日清晨，写得直白而香艳，纤毫毕现。仅限成人。"
+ # v0.73.133-134
+ rule_goh_visit_frequency:0 "天地诸神：拜访众神"
+ setting_goh_visit_frequency_unlimited:0 "随时"
+ setting_goh_visit_frequency_unlimited_desc:0 "每一次朝圣、每一次下界、每一次拜访众神，只要上一次刚刚结束，马上就可以再来一次。"
+ setting_goh_visit_frequency_2m:0 "每2个月"
+ setting_goh_visit_frequency_2m_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每两个月可进行一次。"
+ setting_goh_visit_frequency_3m:0 "每3个月"
+ setting_goh_visit_frequency_3m_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每三个月可进行一次。"
+ setting_goh_visit_frequency_6m:0 "每6个月"
+ setting_goh_visit_frequency_6m_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每六个月可进行一次。"
+ setting_goh_visit_frequency_1y:0 "每年"
+ setting_goh_visit_frequency_1y_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每年可进行一次。"
+ setting_goh_visit_frequency_2y:0 "每2年"
+ setting_goh_visit_frequency_2y_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每两年可进行一次。"

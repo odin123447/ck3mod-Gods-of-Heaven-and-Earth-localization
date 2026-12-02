@@ -1,0 +1,21 @@
+﻿l_simp_chinese:
+ # v0.73.136: the Troy and Alexandria adventures as decisions
+ goh_heed_the_dream_decision:0 "听从地底之梦"
+ goh_heed_the_dream_decision_desc:0 "自从我走下奥林匹斯山，夜复一夜，我总做着同一个梦：一位母亲把一包布交到一个巨人手里，巨人将它整个吞了下去，而那包东西其实是一块石头。地底有什么东西正试图跟我说话。我可以去听一听。"
+ goh_heed_the_dream_decision_tooltip:0 "某个古老的存在，藏在极深的地底，想跟你说上几句。"
+ goh_heed_the_dream_decision_effect:0 "听从黑暗中的声音。#weak（这将开启一段漫长的冒险：英雄时代。）#!"
+ goh_heed_the_dream_decision_confirm:0 "倾听"
+ goh_help_thoth_decision:0 "帮助[GetGlobalVariable('goh_char_9900208').Char.GetFirstName]完成他的法术"
+ goh_help_thoth_decision_desc:0 "书吏之神传来了消息：[GetGlobalVariable('goh_char_9900208').Char.GetFirstName]正在研究一道法术——他一口咬定那只是个小法术，纯粹为了存档记录——而他非常希望有位凡人能帮上一手。神明通常不会开口求人。"
+ goh_help_thoth_decision_tooltip:0 "[GetGlobalVariable('goh_char_9900208').Char.GetFirstName]需要一位凡人来帮忙完成一个小法术。非常小。纯粹为了存档。"
+ goh_help_thoth_decision_effect:0 "传话说我愿意帮忙。#weak（这将开启一段漫长的冒险：亚历山大。）#!"
+ goh_help_thoth_decision_confirm:0 "传话"
+ # v0.73.137: the adventures are ready
+ goh.1382.t:0 "石之梦"
+ goh.1382.desc:0 "我在黑暗中醒来，心怦怦直跳。又是同一个梦：一位母亲把一包布交到一个巨人手里，巨人将它整个吞了下去，而那包东西其实是一块石头。\n\n地底有什么东西如今知道我的名字了。它已经耐心等待了很久很久，还能再耐心等上一阵，但不会永远等下去。"
+ goh.1382.a:0 "等我准备好了，我会去听。"
+ goh.1382.a.tt:0 "#V 听从地底之梦#! 决策现已开启。它将开启一段漫长的冒险：英雄时代。"
+ goh.1383.t:0 "书吏之神的便笺"
+ goh.1383.desc:0 "今早我的桌上放着一卷封好的莎草纸，却没人看见是谁留下的。字迹秀美，墨迹未干。\n\n“一个小法术，”上面写道，“非常小。纯粹为了存档。若蒙一位凡人拨冗相助，我不胜感激。”落款画着一只朱鹭，其下以更小的字写着：“不必着急。我有这世上全部的时间。字面意义上的。”"
+ goh.1383.a:0 "等我准备好了，我会传话过去。"
+ goh.1383.a.tt:0 "#V 帮助[GetGlobalVariable('goh_char_9900208').Char.GetFirstName]完成他的法术#! 决策现已开启。它将开启一段漫长的冒险：亚历山大。"

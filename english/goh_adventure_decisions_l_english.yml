@@ -1,0 +1,21 @@
+﻿l_english:
+ # v0.73.136: the Troy and Alexandria adventures as decisions
+ goh_heed_the_dream_decision:0 "Heed the Dream from Below"
+ goh_heed_the_dream_decision_desc:0 "Since I came down from Olympus I have dreamed the same dream, night after night: a mother handing a bundle of cloth to a giant, and the giant swallowing it whole, and the bundle being a stone. Something under the earth is trying to speak to me. I could listen."
+ goh_heed_the_dream_decision_tooltip:0 "Something old and very far below wants a word with you."
+ goh_heed_the_dream_decision_effect:0 "Listen to the voice from the dark. #weak (This begins a long adventure: the Age of Heroes.)#!"
+ goh_heed_the_dream_decision_confirm:0 "Listen"
+ goh_help_thoth_decision:0 "Help [GetGlobalVariable('goh_char_9900208').Char.GetFirstName] with His Spell"
+ goh_help_thoth_decision_desc:0 "Word has come from the god of scribes: [GetGlobalVariable('goh_char_9900208').Char.GetFirstName] is working on a spell, a small one, he insists, purely for the records, and he would very much like a mortal's help with it. Gods do not usually ask."
+ goh_help_thoth_decision_tooltip:0 "[GetGlobalVariable('goh_char_9900208').Char.GetFirstName] needs a mortal for a small spell. Very small. Purely for the records."
+ goh_help_thoth_decision_effect:0 "Send word that I will help. #weak (This begins a long adventure: Alexandria.)#!"
+ goh_help_thoth_decision_confirm:0 "Send word"
+ # v0.73.137: the adventures are ready
+ goh.1382.t:0 "A Dream of a Stone"
+ goh.1382.desc:0 "I wake in the dark with my heart pounding. The same dream again: a mother handing a bundle of cloth to a giant, the giant swallowing it whole, and the bundle being a stone.\n\nSomething under the earth knows my name now. It has been patient for a very long time, and it can be patient a little longer, but not for ever."
+ goh.1382.a:0 "I will listen when I am ready."
+ goh.1382.a.tt:0 "The #V Heed the Dream from Below#! decision is now open. It begins a long adventure: the Age of Heroes."
+ goh.1383.t:0 "A Note from the God of Scribes"
+ goh.1383.desc:0 "A sealed roll of papyrus is on my table this morning, though nobody saw who left it. The hand is beautiful, the ink still wet.\n\n\"A small spell,\" it says. \"Very small. Purely for the records. I should be grateful for a mortal's help, at your convenience.\" It is signed with an ibis, and underneath, in smaller letters: \"There is no hurry. I have all the time in the world. Literally.\""
+ goh.1383.a:0 "I will send word when I am ready."
+ goh.1383.a.tt:0 "The #V Help [GetGlobalVariable('goh_char_9900208').Char.GetFirstName] with His Spell#! decision is now open. It begins a long adventure: Alexandria."

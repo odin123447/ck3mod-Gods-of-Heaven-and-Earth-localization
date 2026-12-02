@@ -1,0 +1,21 @@
+﻿l_english:
+ # v0.73.130: the saucy scenes game rule
+ rule_goh_saucy_scenes:0 "Gods of Heaven and Earth: Saucy Scenes"
+ setting_goh_saucy_scenes_off:0 "Off"
+ setting_goh_saucy_scenes_off_desc:0 "The gods' nights and mornings after are told warmly but discreetly."
+ setting_goh_saucy_scenes_on:0 "On"
+ setting_goh_saucy_scenes_on_desc:0 "The gods' nights and mornings after are told in frank, sensual detail. For adults only."
+ # v0.73.133-134
+ rule_goh_visit_frequency:0 "Gods of Heaven and Earth: Visits to the Gods"
+ setting_goh_visit_frequency_unlimited:0 "Whenever You Want"
+ setting_goh_visit_frequency_unlimited_desc:0 "Every pilgrimage, descent and visit to the gods can be made again as soon as the last one ends."
+ setting_goh_visit_frequency_2m:0 "Every 2 Months"
+ setting_goh_visit_frequency_2m_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once every two months."
+ setting_goh_visit_frequency_3m:0 "Every 3 Months"
+ setting_goh_visit_frequency_3m_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once every three months."
+ setting_goh_visit_frequency_6m:0 "Every 6 Months"
+ setting_goh_visit_frequency_6m_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once every six months."
+ setting_goh_visit_frequency_1y:0 "Every Year"
+ setting_goh_visit_frequency_1y_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once a year."
+ setting_goh_visit_frequency_2y:0 "Every 2 Years"
+ setting_goh_visit_frequency_2y_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once every two years."

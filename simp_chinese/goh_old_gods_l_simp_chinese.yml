@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+ # v0.73.132: Seek the Old Gods
+ goh_seek_the_old_gods_decision:0 "寻找旧神"
+ goh_seek_the_old_gods_decision_desc:0 "旧神从未真正死去，只是再没有谁前去探望罢了。每一片土地都自有通往他们的道路：一场入门仪式，一次彻夜守候，一份献上的祭品，或是独自在森林里度过的一夜。选一条路走吧。"
+ goh_seek_the_old_gods_decision_tooltip:0 "寻找通往某个古老神系的途径。"
+ goh_seek_the_old_gods_decision_effect:0 "选择要寻找哪些神，以及如何寻找。"
+ goh.1380.t:0 "通往旧神之路"
+ goh.1380.desc:0 "旅人、祭司，还有坐在炉火边的老妇人，讲起来各有各的说法，可故事本身却是同一回事：旧世界的神明依然在那里，藏在他们的山峦、河流与城门之后，等着有谁前来叩门。\n\n希腊人守护着他们的秘仪。北方人把寻神者吊在世界树上。埃及的女祭司仍在传授伊西斯的秘密。斯拉夫的森林里，蕨草每年会有一夜开花。在东方，帝王的祭祀能打开天门；在日本，那智的瀑布会把寻神者涤净。\n\n我该踏上哪一条路？"
+ goh.1380.none:0 "还不是时候。"
+ goh_seek_the_old_gods_decision_confirm:0 "选择一条路"

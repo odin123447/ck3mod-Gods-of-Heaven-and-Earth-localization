@@ -1,0 +1,12 @@
+﻿l_english:
+ # Gods of Heaven and Earth: show eternity instead of an age for the gods (vanilla keys, replaced)
+ CHARACTER_VIEW_AGE: " [Character.Custom('GohAge')]"
+ CHARACTER_AGE_VALUE: "[Character.Custom('GohAge')]"
+ CHARACTER_VIEW_AGE_TT: "[Character.Custom('GohBirthInfo')]"
+ CHARACTER_TT_NAME_AGE:0 "[Character.GetUINameNotMeNoTooltip]#medium , [Character.Custom('GohAge')]#!"
+ CHARACTER_TT_AGE:0 "[Character.Custom('GohAgeYearsOld')]"
+ OUTLINER_PINNED_CHARACTER:0 "[Character.GetShortUINameNotMeNoTooltip]#medium , [Character.Custom('GohAge')]#!"
+ # v0.61.11: and no death date for the dead of the old stories (Troy, Alexandria, the eras before the game)
+ CHARACTER_DEAD_TOOLTIP:2 "[Character.GetDeathReason|U][Character.Custom('GohDeathWhen')]"
+ CHARACTER_DEAD_TOOLTIP_HIDE_KILLER:0 "[Character.GetDeathReasonHideKiller|U][Character.Custom('GohDeathWhen')]"
+ CHARACTER_DEAD_LINEAGE:0 "[Character.GetDeathReason|U][Character.Custom('GohDeathWhenShort')]"

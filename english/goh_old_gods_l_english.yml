@@ -1,0 +1,10 @@
+﻿l_english:
+ # v0.73.132: Seek the Old Gods
+ goh_seek_the_old_gods_decision:0 "Seek the Old Gods"
+ goh_seek_the_old_gods_decision_desc:0 "The old gods were never dead, only no longer visited. Every land has its own road to them: an initiation, a vigil, a sacrifice, a night in the forest. Choose one."
+ goh_seek_the_old_gods_decision_tooltip:0 "Seek a way into one of the old pantheons."
+ goh_seek_the_old_gods_decision_effect:0 "Choose which gods to seek, and how."
+ goh.1380.t:0 "The Roads to the Old Gods"
+ goh.1380.desc:0 "Travellers, priests and old women by the fire all tell it differently, but the story is the same: the gods of the old world are still there, behind their mountains and rivers and gates, waiting for someone to come and knock.\n\nThe Greeks keep their Mysteries. The North hangs its seekers on the World Tree. Egypt's priestesses still teach the secrets of Isis. In the Slavic forests a fern flowers one night a year. In the East, an emperor's sacrifice opens the Gate of Heaven, and in Japan the waterfall at Nachi washes the seeker clean.\n\nWhich road will I take?"
+ goh.1380.none:0 "Not yet."
+ goh_seek_the_old_gods_decision_confirm:0 "Choose a road"
