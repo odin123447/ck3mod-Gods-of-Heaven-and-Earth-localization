@@ -19,3 +19,12 @@
  setting_goh_visit_frequency_1y_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once a year."
  setting_goh_visit_frequency_2y:0 "Every 2 Years"
  setting_goh_visit_frequency_2y_desc:0 "Each journey to the gods (Olympus, the Underworld, Asgard, Helheim, the Court of Ra, the Duat, the Old Ways, the Immortals, the Kami) can be made once every two years."
+ # v1.0.115
+ rule_goh_gods_in_mortal_affairs:0 "Gods of Heaven and Earth: Gods in Mortal Affairs"
+ setting_goh_gods_in_mortal_affairs_apart:0 "Above It All"
+ setting_goh_gods_in_mortal_affairs_apart_desc:0 "Gods never join mortal plots, and can never be offered or invited away. Relies on the mod's copies of vanilla files."
+ # v1.0.116
+ setting_goh_gods_in_mortal_affairs_protected:0 "Protected Mode"
+ setting_goh_gods_in_mortal_affairs_protected_desc:0 "The same, without relying on those copies. Choose this if another mod changes schemes or Offer Courtier."
+ goh_gods_above_mortal_affairs:0 "Above Mortal Affairs"
+ goh_gods_above_mortal_affairs_desc:0 "A god does not lend a hand in a mortal's plots, and does not give away the members of a divine court."

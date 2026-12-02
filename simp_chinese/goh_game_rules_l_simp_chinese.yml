@@ -19,3 +19,12 @@
  setting_goh_visit_frequency_1y_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每年可进行一次。"
  setting_goh_visit_frequency_2y:0 "每2年"
  setting_goh_visit_frequency_2y_desc:0 "前往众神之处（奥林匹斯、冥界、阿斯加德、赫尔海姆、拉之庭、杜阿特、古道、仙人、日本众神）的旅程，每两年可进行一次。"
+ # v1.0.115
+ rule_goh_gods_in_mortal_affairs:0 "天地诸神：众神与凡俗事务"
+ setting_goh_gods_in_mortal_affairs_apart:0 "置身事外"
+ setting_goh_gods_in_mortal_affairs_apart_desc:0 "众神从不参与凡人的阴谋，也永远不会被献上或被邀请走。此选项依赖本模组替换原版文件的副本。"
+ # v1.0.116
+ setting_goh_gods_in_mortal_affairs_protected:0 "保护模式"
+ setting_goh_gods_in_mortal_affairs_protected_desc:0 "效果相同，但不依赖那些替换副本。如果有其他模组改动了阴谋系统或“献上廷臣”，请选这一项。"
+ goh_gods_above_mortal_affairs:0 "超然于凡俗事务"
+ goh_gods_above_mortal_affairs_desc:0 "神明不会在凡人的阴谋里搭手，也不会把神明宫廷的成员交出去。"

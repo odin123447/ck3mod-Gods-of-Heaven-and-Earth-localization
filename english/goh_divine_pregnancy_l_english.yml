@@ -2,9 +2,9 @@
  # v1.0.84, the user's design: the Divine Pregnancies game rule
  rule_goh_divine_pregnancies:0 "Gods of Heaven and Earth: Divine Pregnancies"
  setting_goh_divine_pregnancies_normal:0 "Normal Divine Pregnancies"
- setting_goh_divine_pregnancies_normal_desc:0 "Goddesses and lesser divinities carry their children like mortals, but their pregnancies never go wrong. Uses the mod's own pregnancy events."
+ setting_goh_divine_pregnancies_normal_desc:0 "Goddesses carry their children like mortals, through the mod's own pregnancy events, and nothing ever goes wrong."
  setting_goh_divine_pregnancies_protected:0 "Protected Mode"
- setting_goh_divine_pregnancies_protected_desc:0 "Goddesses and lesser divinities never go through the pregnancy events: they carry a divine child for nine months, then give birth. Helen, Clytemnestra, Cleopatra and female players have ordinary pregnancies.\n\n#warning Use this to avoid conflicts with other mods that change pregnancy. Load those mods after this one.#!"
+ setting_goh_divine_pregnancies_protected_desc:0 "Goddesses skip the pregnancy events and simply give birth nine months later. Mortal women are unaffected.\n\n#warning Choose this if another mod changes pregnancy, and load it after this one.#!"
  trait_goh_with_divine_child:0 "With Divine Child"
  trait_goh_with_divine_child_desc:0 "This character is carrying a divine child, and will give birth when the nine months are over."
  trait_goh_with_divine_child_character_desc:0 "[ROOT.Char.GetFirstNamePossessive] child will be born when the nine months are over."
@@ -18,3 +18,11 @@
  goh.1673.desc.kaguya:0 "On the night of the full moon [goh_divine_wife.GetFirstName] is waiting for me on the veranda, looking up at the sky the way she does. When I sit beside her she takes my hand and holds it against her stomach. \"There will be someone new to look at the Moon with us,\" she says softly. \"Somebody who belongs down here. Like me, now.\""
  goh.1673.desc.himiko:0 "[goh_divine_wife.GetFirstName] sends her thousand women out of the room, every one of them, which she has never done, and then sits down beside me with a bronze mirror in her lap. \"I have looked,\" she says, very seriously. \"I have asked the bones. I have asked the mirror twice.\" Then she laughs, and throws her arms round my neck. \"There is a child. Ours. The bones are very clear.\""
  goh.1673.a:0 "A child of ours!"
+ # v1.0.87, the user: the Divine Fertility Rate game rule
+ rule_goh_divine_fertility:0 "Gods of Heaven and Earth: Divine Fertility Rate"
+ setting_goh_divine_fertility_half:0 "Half"
+ setting_goh_divine_fertility_half_desc:0 "Altar nights and home visits give a child half as often: 25% at the altar; on a home visit, 50% for the first child and 12% for each one after. Special events keep their own chances."
+ setting_goh_divine_fertility_default:0 "Default"
+ setting_goh_divine_fertility_default_desc:0 "50% at the altar; on a home visit, the first child always comes, then 25% for each one after. Special events keep their own chances."
+ setting_goh_divine_fertility_double:0 "Double"
+ setting_goh_divine_fertility_double_desc:0 "Altar nights and home visits give a child twice as often: always at the altar; on a home visit, the first child always comes, then 50% for each one after. Special events keep their own chances."

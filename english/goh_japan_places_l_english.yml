@@ -257,7 +257,7 @@
  goh.1460.c:0 "Pay the shrine for a gentler rite in the pool."
  goh.1460.c.flavor:0 "The kami will not mind. Probably."
  goh_outcome.misogi_night_win:0 "The water hits me like a falling roof, and for the first hour all I can think about is the cold. Then I stop thinking at all. At dawn the yamabushi leads me out of the pool, and I am shaking, and empty, and clean, and the forest looks as if I had never seen it before."
- goh_outcome.misogi_night_win.a:0 "Clean."
+ goh_outcome.misogi_night_win.a:0 "I feel new."
  goh_outcome.misogi_night_lose:0 "The water hits me like a falling roof, and before midnight it has knocked me flat into the pool twice. The third time the yamabushi drags me out. "Next year," he says kindly, wrapping me in a blanket. "The falls will still be here.""
  goh_outcome.misogi_night_lose.a:0 "I will be back."
  goh_outcome.misogi_rite_win:0 "I chant when he chants, breathe when he breathes, and scatter salt when he scatters salt, and the falls pour over me, and somewhere in the middle of the rite, the cold stops mattering. When it is over he nods. "The kami will see you now.""

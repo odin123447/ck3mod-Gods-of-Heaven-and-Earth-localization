@@ -82,8 +82,11 @@
  goh_sanzangs_sutras_desc:0 "唐三藏给此人读了她从印度带回来的经卷——全部，仔仔细细，还带着注解。有些东西留了下来。"
  goh_sanzang_sheltered_opinion:0 "为我挡了妖怪"
  goh_sanzang_turned_away_opinion:0 "把我赶走了"
-
- # --- 以下为模组更新新增条目（据英文同步翻译） ---
+ # v1.0.64 (the user): a lesser divinity greets her own child
  goh.1540.desc.child:0 "在西部沙漠之外的一处山口，我听见一个女人扯着嗓子、飞快地念诵《心经》，紧接着就是一阵稀里哗啦的巨响。转过下一个弯，[GetGlobalVariable('goh_char_9900433').Char.Custom('GohName')]顺着大路跑了过来，一手提着锡杖，一手拎着草鞋；她身后跟着一个又大又毛茸茸、饿得直舔嘴唇的东西。她看见我，整张脸在奔跑中一下子亮了起来。“哦！是你！我亲生的孩子，都长这么大了，多好啊！你好！我真为你骄傲！你愿意帮帮你母亲吗？”"
  goh.1541.desc.child:0 "瀑布后面，水帘洞里，一个年轻僧人端端正正地坐在一块岩石上，正在给[GetGlobalVariable('goh_char_9900411').Char.Custom('GohName')]讲五戒；他戴着金箍坐在地板上，冲她挤眉弄眼地做鬼脸。她看见我时，[GetGlobalVariable('goh_char_9900433').Char.Custom('GohName')]脸红到了耳根。“哦！你！进来，进来！悟空，这位是……是我的一位亲戚。很远房的亲戚。从很远的地方来的。别咧嘴笑了。”他还是在咧嘴笑。“悟空。打个招呼，不然我可要念咒了。”"
  goh.1542.desc.child:0 "天刚黑，我的大门外就响起一阵急促的敲门声；守卫把门打开，[GetGlobalVariable('goh_char_9900433').Char.Custom('GohName')]跌跌撞撞地扑了进来，上气不接下气，僧袍撕破了，锡杖断成了两截。“抱歉！太抱歉了！你好啊，我的宝贝！你最近有好好吃饭吗？你看着瘦了。有妖怪，很多妖怪。它们又想吃掉我。”墙外的黑暗里，有什么东西笑了。“你母亲能在你这里借住一晚吗？”"
+ # v1.0.136: the mornings after (older nights) —— 旧夜之后的清晨
+ goh.1737.desc:0 "早晨，天还没亮[GetGlobalVariable('goh_char_9900433').Char.Custom('GohName')]就起来了，穿着僧衣盘腿坐在地上，极有尊严地做晨课，头发却乱成一团。念到一半，她忘了念到哪儿。她从头再来一遍。然后她放弃了，爬回被子里，向我宣布：这一回让弟子们自己去做早饭。"
+ goh.1737.t:0 "僧人的清晨"
+ goh.1543.sleep:0 "让她睡吧。"

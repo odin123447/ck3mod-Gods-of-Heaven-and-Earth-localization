@@ -73,9 +73,9 @@
  goh_contest.yuelao_couple.win:0 "#P The thread holds#!"
  goh_contest.yuelao_couple.lose:0 "#N The wall goes up#!"
  goh_outcome.contest_yuelao_couple_win:0 "I do not ask either of them about the quarrel. I sit with the old woman all morning and ask her how they met, and she tells me: a spring fair, fifty years ago, and a young man selling dumplings who burnt every one of them because he was watching her. In the afternoon I sit with the old man and ask him the same, and he tells me the same story, down to the dumplings, and how many he burnt. That evening, without a word to anyone, he goes into the kitchen and makes dumplings, and burns them, and carries them across the courtyard to her. She eats every one. The mason goes home. [GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')] sits on the well-head with his sleeve over his eyes. \"Fifty years,\" he says. \"It held.\""
- goh_outcome.contest_yuelao_couple_win.a:0 "It held."
+ goh_outcome.contest_yuelao_couple_win.a:0 "To the dumplings!"
  goh_outcome.contest_yuelao_couple_lose:0 "I ask the old woman about the quarrel, and she tells me, at length; then I ask the old man, and he tells me something completely different; and when I try to put the two together, they both remember exactly what it was about, and are angrier than ever. The wall goes up before the summer. It has a small door in it, very low, which both of them pretend not to use. [GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')] looks at the door for a long time. \"Well,\" he says. \"A door is something.\""
- goh_outcome.contest_yuelao_couple_lose.a:0 "A door is something."
+ goh_outcome.contest_yuelao_couple_lose.a:0 "They will use it."
 
  # Hou Yi
  goh.0202.contest_houyi:0 "@skill_prowess_icon! Shoot the nine suns."
@@ -95,7 +95,7 @@
  goh_contest.guandi.lose:0 "#N The blade finds you#!"
  goh_outcome.contest_guandi.t:0 "The Oath"
  goh_outcome.contest_guandi_win:0 "The Green Dragon Crescent Blade comes down like a falling tree, and I do not step back. It stops a finger's width from my head. Guandi looks at me over the blade, then lowers it and holds out his hand. "Brother," he says."
- goh_outcome.contest_guandi_win.a:0 "Brother."
+ goh_outcome.contest_guandi_win.a:0 "An honour."
  goh_outcome.contest_guandi_lose:0 "I flinch. Only a little, but Guandi sees it, and the flat of the blade catches me on the shoulder and puts me on the floor. He helps me up himself. "Again, next year," he says. "Everyone flinches the first time.""
  goh_outcome.contest_guandi_lose.a:0 "My shoulder will remember this."
 
@@ -106,7 +106,7 @@
  goh_contest.leigong.lose:0 "#N The lightning finds you#!"
  goh_outcome.contest_leigong.t:0 "Before the Thunder"
  goh_outcome.contest_leigong_win:0 "[GetGlobalVariable('goh_char_9900406').Char.Custom('GohName')] raises his hammer and strikes the drum above my head, and the sound is so huge that it is almost silence. When it fades, I am still standing, unburnt. The Duke of Thunder grunts. "Clean," he says, as if surprised."
- goh_outcome.contest_leigong_win.a:0 "Clean."
+ goh_outcome.contest_leigong_win.a:0 "My ears are ringing."
  goh_outcome.contest_leigong_lose:0 "The drum sounds, and the lightning comes down, and it is like being hit by the whole sky at once. I wake up on the floor with my hair standing on end and a burn on my arm in the shape of a branch. [GetGlobalVariable('goh_char_9900406').Char.Custom('GohName')] is looking down at me. "You know what for," he says."
  goh_outcome.contest_leigong_lose.a:0 "I do not argue with thunder."
  goh.0202.contest_leigong_storm:0 "@skill_martial_icon! Command his storm against the drought."
@@ -140,7 +140,7 @@
  goh_outcome.contest_caishen_win:0 "We haggle over an imaginary cargo of tea for an hour, and somewhere along the way I sell him his own oranges at twice what he paid for them. [GetGlobalVariable('goh_char_9900408').Char.Custom('GohName')] roars with laughter and pays me double. "That is how you do it!" he cries."
  goh_outcome.contest_caishen_win.a:0 "I count my coins twice on the way home."
  goh_outcome.contest_caishen_lose:0 "I am sure I am winning right up until the moment I realise I have bought back my own stake from him at a premium. [GetGlobalVariable('goh_char_9900408').Char.Custom('GohName')] pats my hand kindly and keeps the gold. "Next time," he says. "You nearly had me.""
- goh_outcome.contest_caishen_lose.a:0 "Nearly."
+ goh_outcome.contest_caishen_lose.a:0 "I want my gold back."
 
  # Yanluo Wang
  goh.0202.contest_yanluo:0 "@skill_diplomacy_icon! @skill_learning_icon! Ask to read my own page in the Ledger."
@@ -149,7 +149,7 @@
  goh_contest.yanluo.lose:0 "#N You see the date#!"
  goh_outcome.contest_yanluo.t:0 "Read Your Own Page"
  goh_outcome.contest_yanluo_win:0 "My page is short and full of small handwriting. Near the bottom there is a line I do not agree with, and I say so, and argue it, and cite three of my good deeds he has left out. [GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')] listens, frowns, checks something, and then picks up his brush and adds a few words. "Fair," he says."
- goh_outcome.contest_yanluo_win.a:0 "Fair."
+ goh_outcome.contest_yanluo_win.a:0 "Thank you, Judge."
  goh_outcome.contest_yanluo_lose:0 "I read my page to the bottom. There is a date there. I cannot find a single thing to argue with, and I cannot stop looking at it. [GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')] closes the Ledger gently. "Everyone wishes they had not looked," he says."
  goh_outcome.contest_yanluo_lose.a:0 "I wish I had not looked."
  goh.0202.contest_yanluo_ledger:0 "@skill_stewardship_icon! Find the error in the Ledger."
@@ -159,9 +159,9 @@
  goh_contest.yanluo_ledger.win:0 "#P He sits up in his coffin#!"
  goh_contest.yanluo_ledger.lose:0 "#N Two days too late#!"
  goh_outcome.contest_yanluo_ledger_win:0 "The Ledger has no index, so I make one. I go back through every summons the village has received in a hundred years, and the warrants of the two constables, and the clerk's copy of the clerk's copy, until I find it: two men called Wang Er, one a carter of sixty with a cough, one a farmer of thirty-four with three children, and a summons that names neither house nor father. I take the farmer back up the long stair myself and put him into his body on the third day, in the middle of his own funeral. He sits up in the coffin and asks for tea. Then I go back and add one column to the Ledger: the father's name, for every soul in it. [GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')] looks at the new column for a long time. \"One column,\" he says. \"Nine hundred years, and nobody thought of one column.\""
- goh_outcome.contest_yanluo_ledger_win.a:0 "One column."
+ goh_outcome.contest_yanluo_ledger_win.a:0 "Glad to help."
  goh_outcome.contest_yanluo_ledger_lose:0 "I go through the records, and the warrants, and the copies of the copies, and find the error at last on the fourth day. I take the farmer back up the long stair as fast as I can. He wakes in his own bed, alive and well, two days after his funeral, to find his wife in mourning white, his name on a tablet in the ancestral hall, and the village headman refusing to take it off the register, because the paperwork has already gone to the county. For ten years he is officially dead. [GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')] closes the Ledger. \"Paperwork,\" he says. \"It is the same up there as down here.\""
- goh_outcome.contest_yanluo_ledger_lose.a:0 "The same up there as down here."
+ goh_outcome.contest_yanluo_ledger_lose.a:0 "Poor man."
 
  # Zao Jun
  goh.0202.contest_zaojun:0 "@skill_intrigue_icon! Talk him into a sweet report."
@@ -208,9 +208,9 @@
  goh_contest.xiwangmu_poem.win:0 "#P It scans#!"
  goh_contest.xiwangmu_poem.lose:0 "#N The rhyme breaks#!"
  goh_outcome.contest_xiwangmu_poem_win:0 "I do not try to write anything clever. I take her own words, the white clouds and the far road and the mountains in between, and answer them line for line, in the old four-word measure, on her rhymes: that the road was long, and the clouds were many, and a king's three years are not a goddess's three years, and that he was sorry. It takes me all night by the Jade Pool. At dawn I give it to her. She reads it once, and then again, and then [GetGlobalVariable('goh_char_9900412').Char.Custom('GohName')] smiles, which she almost never does. \"Three thousand years late,\" she says. \"But it scans.\" She folds it, and puts it away in her sleeve."
- goh_outcome.contest_xiwangmu_poem_win.a:0 "Three thousand years late."
+ goh_outcome.contest_xiwangmu_poem_win.a:0 "I will write you another."
  goh_outcome.contest_xiwangmu_poem_lose:0 "I write all night, and it is a fine poem, I think, full of feeling; but somewhere in the third couplet I lose her rhyme, and once it is lost I cannot find it again, and in the end I give her what I have. [GetGlobalVariable('goh_char_9900412').Char.Custom('GohName')] reads it to the end, and sets it down on the edge of the Jade Pool, very gently, as if it might break. \"Thank you,\" she says. \"He did not write back either.\""
- goh_outcome.contest_xiwangmu_poem_lose.a:0 "He did not write back either."
+ goh_outcome.contest_xiwangmu_poem_lose.a:0 "I am sorry."
 
  # Nüwa
  goh.0202.contest_nuwa:0 "@skill_learning_icon! @skill_stewardship_icon! Help her mend the sky."
@@ -219,7 +219,7 @@
  goh_contest.nuwa.lose:0 "#N The stone falls#!"
  goh_outcome.contest_nuwa.t:0 "Mend the Sky"
  goh_outcome.contest_nuwa_win:0 "I hold the five-coloured stone in the crack while [GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')] melts it into place, and for a moment I can see right through the sky into whatever is behind it. Then it seals, and the stone glows, and the crack is gone. [GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')] hugs me, getting clay everywhere. "There," she says. "Mended.""
- goh_outcome.contest_nuwa_win.a:0 "Mended."
+ goh_outcome.contest_nuwa_win.a:0 "And I am covered in clay."
  goh_outcome.contest_nuwa_lose:0 "The stone is heavier than it looks, and it slips through my fingers and falls, and falls, and somewhere far below there is a very small splash. [GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')] pats my shoulder. "Never mind," she says. "I will make another one.""
  goh_outcome.contest_nuwa_lose.a:0 "Sorry."
 

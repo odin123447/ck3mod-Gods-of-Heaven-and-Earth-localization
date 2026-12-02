@@ -18,3 +18,11 @@
  goh.1673.desc.kaguya:0 "月圆之夜，[goh_divine_wife.GetFirstName]像往常一样在廊下等我，抬着头看天。我坐到她身边，她拉起我的手放在她肚子上。“以后就多一个人陪咱们看月亮了，”她轻声说，“一个属于这世界的人。就像现在的我一样。”"
  goh.1673.desc.himiko:0 "[goh_divine_wife.GetFirstName]把她那一千个侍女全赶出了房间，她以前从来没这么干过。然后她抱着面铜镜坐到我旁边。“我看过了，”她一本正经地说，“我占卜了骨头。我还问了两遍铜镜。”接着她突然笑起来，一把搂住我的脖子。“真的有孩子了！咱们的！骨头显示得清清楚楚。”"
  goh.1673.a:0 "我们的孩子！"
+ # v1.0.87：神圣生育率游戏规则
+ rule_goh_divine_fertility:0 "天地诸神：神圣生育率"
+ setting_goh_divine_fertility_half:0 "减半"
+ setting_goh_divine_fertility_half_desc:0 "祭坛之夜与神明登门的受孕几率减半：祭坛为 25%；神明登门时，第一个孩子为 50%，此后每多一个为 12%。特殊事件仍按各自的几率计算。"
+ setting_goh_divine_fertility_default:0 "默认"
+ setting_goh_divine_fertility_default_desc:0 "祭坛为 50%；神明登门时，第一个孩子必定到来，此后每多一个为 25%。特殊事件仍按各自的几率计算。"
+ setting_goh_divine_fertility_double:0 "翻倍"
+ setting_goh_divine_fertility_double_desc:0 "祭坛之夜与神明登门的受孕几率翻倍：祭坛必定受孕；神明登门时，第一个孩子必定到来，此后每多一个为 50%。特殊事件仍按各自的几率计算。"
