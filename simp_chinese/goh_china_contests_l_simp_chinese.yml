@@ -72,10 +72,10 @@
  goh_outcome.contest_yuelao_couple.t:0 "五十年的结"
  goh_contest.yuelao_couple.win:0 "#P 红线未断#!"
  goh_contest.yuelao_couple.lose:0 "#N 墙砌起来了#!"
- goh_outcome.contest_yuelao_couple_win:0 "我没有问他们任何一个人那场争吵。我整个上午都陪着老太太，问她两人当初是怎么相识的；她告诉我：五十年前的一场春集，有个卖饺子的年轻人，因为一直看着她，把每一只饺子都煎糊了。下午我陪着老头，问他同样的问题，他讲的也是同一个故事，连饺子都一模一样，连糊了几只都记得清楚。那天傍晚，他一句话也没跟人说，走进厨房包了饺子，煮糊了，端着穿过院子送到她面前。她一只不剩地吃完了。泥瓦匠收了工回家。[GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')]坐在井栏上，用袖子遮着眼睛。“五十年了，”他说，“它没断。”"
- goh_outcome.contest_yuelao_couple_win.a:0 "它没断。"
- goh_outcome.contest_yuelao_couple_lose:0 "我问老太太那场争吵的缘由，她滔滔不绝地讲了很久；我再去问老头，他说的却完全是另一回事；等我想把两种说法凑到一处，两人反倒都清清楚楚地记起了当初争的是什么，火气比从前更大。夏天还没到，墙就砌了起来。墙上留了一扇很低的小门，两个人都装作从不走它。[GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')]盯着那扇门看了很久。“也罢，”他说，“有扇门，总算是点东西。”"
- goh_outcome.contest_yuelao_couple_lose.a:0 "总算还有扇门。"
+ goh_outcome.contest_yuelao_couple_win:0 "我没有问他们任何一个人那场争吵。我整个上午都陪着老太太，问她两人当初是怎么相识的；她告诉我：五十年前的一场春日集市，有个卖饺子的年轻人，因为一直看着她，把每一只饺子都煎糊了。下午我陪着老头，问他同样的问题，他讲的也是同一个故事，连饺子都一模一样，连糊了几只都记得清楚。那天傍晚，他一句话也没跟人说，走进厨房包了饺子，煮糊了，端着穿过院子送到她面前。她一只不剩地吃完了。泥瓦匠收了工回家。[GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')]坐在井栏上，用袖子遮着眼睛。“五十年了，”他说，“它守住了。”"
+ goh_outcome.contest_yuelao_couple_win.a:0 "为饺子干杯。"
+ goh_outcome.contest_yuelao_couple_lose:0 "我问老太太那场争吵的缘由，她滔滔不绝地讲了很久；我再去问老头，他说的却完全是另一回事；等我想把两种说法凑到一处，两人反倒都清清楚楚地记起了当初争的是什么，而且比先前更生气了。夏天还没到，墙就砌了起来。墙上留了一扇很低的小门，两个人都装作从不走它。[GetGlobalVariable('goh_char_9900403').Char.Custom('GohName')]盯着那扇门看了很久。“也罢，”他说，“有扇门，也算有点东西。”"
+ goh_outcome.contest_yuelao_couple_lose.a:0 "他们会用上那扇门的。"
 
  # Hou Yi
  goh.0202.contest_houyi:0 "@skill_prowess_icon! 射落九日。"
@@ -95,7 +95,7 @@
  goh_contest.guandi.lose:0 "#N 刀锋找到了你#!"
  goh_outcome.contest_guandi.t:0 "誓言"
  goh_outcome.contest_guandi_win:0 "青龙偃月刀像一棵倒下的大树那样劈了下来，而我没有后退半步。刀锋停在我头顶一指宽的地方。关帝隔着刀身看着我，随后把刀放下，向我伸出了手。“兄弟，”他说。"
- goh_outcome.contest_guandi_win.a:0 "兄弟。"
+ goh_outcome.contest_guandi_win.a:0 "荣幸之至。"
  goh_outcome.contest_guandi_lose:0 "我缩了一下。只缩了那么一点点，可关帝还是看见了，刀面横着拍在我肩上，把我打翻在地。他亲自把我扶了起来。“明年再来，”他说，“谁第一次都会缩。”"
  goh_outcome.contest_guandi_lose.a:0 "我的肩膀会记住这一下。"
 
@@ -105,8 +105,8 @@
  goh_contest.leigong.win:0 "#P 只有雷声#!"
  goh_contest.leigong.lose:0 "#N 闪电找到了你#!"
  goh_outcome.contest_leigong.t:0 "雷霆之前"
- goh_outcome.contest_leigong_win:0 "[GetGlobalVariable('goh_char_9900406').Char.Custom('GohName')]举起锤子，敲响了我头顶上方的那面鼓，那声音大得几乎成了一种寂静。等声音散去，我还站在原地，一点也没有被烧焦。雷公哼了一声。“干净，”他说，语气里似乎有点意外。"
- goh_outcome.contest_leigong_win.a:0 "干净。"
+ goh_outcome.contest_leigong_win:0 "[GetGlobalVariable('goh_char_9900406').Char.Custom('GohName')]举起锤子，敲响了我头顶上方的那面鼓，那声音大得几乎成了一种寂静。等声音散去，我还站在原地，一点也没有被烧焦。雷公哼了一声，仿佛有点意外“干净，”他说，语气里似乎有点意外。"
+ goh_outcome.contest_leigong_win.a:0 "我的耳朵在嗡嗡响。"
  goh_outcome.contest_leigong_lose:0 "鼓声响起，闪电随之劈落，那感觉就像被整片天空同时砸中。我醒来时躺在地上，头发根根倒竖，手臂上留下一道树枝形状的灼伤。[GetGlobalVariable('goh_char_9900406').Char.Custom('GohName')]正低头看着我。“你自己知道是为什么，”他说。"
  goh_outcome.contest_leigong_lose.a:0 "我不和雷霆争辩。"
  goh.0202.contest_leigong_storm:0 "@skill_martial_icon! 指挥他的风暴对抗旱灾。"
@@ -140,7 +140,7 @@
  goh_outcome.contest_caishen_win:0 "我们为一批根本不存在的茶叶讨价还价了整整一个时辰，不知不觉间，我竟把他自己的橘子以两倍的价钱卖还给了他。[GetGlobalVariable('goh_char_9900408').Char.Custom('GohName')]放声大笑，付了我双倍的价钱。“这才叫会做生意！”他喊道。"
  goh_outcome.contest_caishen_win.a:0 "回家的路上我数了两遍钱。"
  goh_outcome.contest_caishen_lose:0 "我一直以为自己稳赢，直到那一刻才发现，我竟然以高价从他手里买回了我自己的本钱。[GetGlobalVariable('goh_char_9900408').Char.Custom('GohName')]和气地拍了拍我的手，把那笔金子收下了。“下一次吧，”他说，“你差一点就赢过我了。”"
- goh_outcome.contest_caishen_lose.a:0 "差一点。"
+ goh_outcome.contest_caishen_lose.a:0 "我要把我的金子要回来。"
 
  # Yanluo Wang
  goh.0202.contest_yanluo:0 "@skill_diplomacy_icon! @skill_learning_icon! 请求阅读自己在生死簿上的那一页。"
@@ -149,7 +149,7 @@
  goh_contest.yanluo.lose:0 "#N 你看见了死期#!"
  goh_outcome.contest_yanluo.t:0 "读自己的那一页"
  goh_outcome.contest_yanluo_win:0 "我那一页写得很短，密密麻麻全是小字。快到末尾的地方有一行我不同意，我便指了出来，跟它争辩，还引述了他漏记的三件善行。[GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')]听着，皱起眉头，又核对了一下什么，然后拿起笔添了几个字。“公道，”他说。"
- goh_outcome.contest_yanluo_win.a:0 "公道。"
+ goh_outcome.contest_yanluo_win.a:0 "谢过判官。"
  goh_outcome.contest_yanluo_lose:0 "我把自己那一页读到了最后。上面写着一个日期。我找不到任何可以争辩的地方，却也没法让自己不去看它。[GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')]轻轻合上了那本生死簿。“每个人到头来都希望自己没看过，”他说。"
  goh_outcome.contest_yanluo_lose.a:0 "我希望我没看过。"
  goh.0202.contest_yanluo_ledger:0 "@skill_stewardship_icon! 找出生死簿中的错处。"
@@ -159,9 +159,9 @@
  goh_contest.yanluo_ledger.win:0 "#P 他在棺材里坐了起来#!"
  goh_contest.yanluo_ledger.lose:0 "#N 迟了两天#!"
  goh_outcome.contest_yanluo_ledger_win:0 "生死簿没有索引，我就给它编一份。我把这村子一百年里收到的每一道勾牒、两位差役的拘票，还有书吏抄本书吏的抄本，全都翻了一遍，终于找到了症结：村里有两个都叫王二的人，一个是六十岁、咳嗽不止的车夫，一个是三十四岁、有三个孩子的农夫，而那道勾牒上既没写门牌，也没写父亲的名字。我亲自带着农夫走上那道长长的石阶，在第三天把他送回肉身——就在他自己的葬礼进行到一半的时候。他从棺材里坐起来，要茶喝。然后我回去，为生死簿添了一栏：在每一个名字后面，写上其父之名。[GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')]盯着新添的那一栏看了很久。“一栏，”他说，“九百年了，竟没一个人想到添一栏。”"
- goh_outcome.contest_yanluo_ledger_win.a:0 "一栏而已。"
+ goh_outcome.contest_yanluo_ledger_win.a:0 "乐意效劳。"
  goh_outcome.contest_yanluo_ledger_lose:0 "我翻遍簿册、拘票，还有抄本的抄本，直到第四天才找出错在哪里。我用最快的速度带农夫走上那道长长的石阶。他在自己的床上醒来，活得好好的，可那已是葬礼之后两天：妻子一身缟素，他的名字刻在祠堂的牌位上，村长却不肯把他从名册上除名，因为文书早已送到县里去了。此后十年，他在官面上都是个死人。[GetGlobalVariable('goh_char_9900409').Char.Custom('GohName')]合上生死簿。“文书，”他说，“上头和底下，一个样。”"
- goh_outcome.contest_yanluo_ledger_lose.a:0 "上头和底下都一样。"
+ goh_outcome.contest_yanluo_ledger_lose.a:0 "可怜的人。"
 
  # Zao Jun
  goh.0202.contest_zaojun:0 "@skill_intrigue_icon! 说服他美言几句。"
@@ -208,9 +208,9 @@
  goh_contest.xiwangmu_poem.win:0 "#P 平仄合律#!"
  goh_contest.xiwangmu_poem.lose:0 "#N 韵脚断了#!"
  goh_outcome.contest_xiwangmu_poem_win:0 "我不去刻意求巧。我只取她自己的句子——白云、远道、中间隔着的群山——用古拙的四言，依着她的韵脚，一句一句地作答：路很长，云很多，君王的三载不是神女的三年，而他心里有愧。我在玉池边写了一整夜。天亮时，我把它呈给她。她读了一遍，又读了一遍，然后[GetGlobalVariable('goh_char_9900412').Char.Custom('GohName')]笑了——她几乎从不笑。“迟了三千年，”她说，“不过，合律。”她把诗折好，收进袖中。"
- goh_outcome.contest_xiwangmu_poem_win.a:0 "迟了三千年。"
+ goh_outcome.contest_xiwangmu_poem_win.a:0 "我再给你写一首。"
  goh_outcome.contest_xiwangmu_poem_lose:0 "我写了一整夜，自认为这是一首好诗，情意饱满；可到了第三联某处，我把她的韵丢了，一丢就再也找不回来，最后只能把写成的这些呈上去。[GetGlobalVariable('goh_char_9900412').Char.Custom('GohName')]从头读到尾，轻轻把它放在玉池边上，仿佛怕它碎了。“谢谢你，”她说，“他也没有回信。”"
- goh_outcome.contest_xiwangmu_poem_lose.a:0 "他也没有回信。"
+ goh_outcome.contest_xiwangmu_poem_lose.a:0 "我很抱歉。"
 
  # Nüwa
  goh.0202.contest_nuwa:0 "@skill_learning_icon! @skill_stewardship_icon! 帮她补天。"
@@ -219,7 +219,7 @@
  goh_contest.nuwa.lose:0 "#N 石头掉了#!"
  goh_outcome.contest_nuwa.t:0 "补天"
  goh_outcome.contest_nuwa_win:0 "我扶着五色石对准裂缝，[GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')]把它熔化、嵌了进去。有那么一瞬间，我能透过天空，看见它背后的东西。随后裂缝合拢，石头泛起光，那道缝隙就消失了。[GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')]抱住了我，蹭得我一身都是泥。“好了，”她说，“补上了。”"
- goh_outcome.contest_nuwa_win.a:0 "补好了。"
+ goh_outcome.contest_nuwa_win.a:0 "而我沾了一身泥。"
  goh_outcome.contest_nuwa_lose:0 "那块石头比看上去要重得多，它从我指缝里滑了出去，一直往下掉，往下掉，最后在很远很远的下方传来一声极轻的溅水声。[GetGlobalVariable('goh_char_9900413').Char.Custom('GohName')]拍了拍我的肩膀。“不要紧，”她说，“我再做一个就是了。”"
  goh_outcome.contest_nuwa_lose.a:0 "抱歉。"
 

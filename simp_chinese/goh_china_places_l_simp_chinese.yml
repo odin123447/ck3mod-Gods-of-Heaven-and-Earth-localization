@@ -172,8 +172,8 @@
  goh_outcome.huaguo_leap_lose.a:0 "我是故意的。"
  goh_outcome.huaguo_monkeys_win:0 "我把食物分给猴子们，任由它们爬满我全身、抢走我的帽子。这样过了一个钟头，一只灰毛老猴牵起我的手，领我绕过瀑布，沿着一道岩架往前走，最后从岩石的裂缝里钻了进去。至少身上是干的。"
  goh_outcome.huaguo_monkeys_win.a:0 "后门。我就知道。"
- goh_outcome.huaguo_monkeys_lose:0 "猴子们非常友好。它们叽叽喳喳地领我从洞穴后头走进去，等我们走到地方，我的帽子、手套和钱袋都已经不见了。它们一样也不肯还给我。"
- goh_outcome.huaguo_monkeys_lose.a:0 "猴子。"
+ goh_outcome.huaguo_monkeys_lose:0 "猴子们非常热情。它们叽叽喳喳地领我从洞穴后头走进去，等我们走到地方，我的帽子、手套和钱袋都已经不见了。它们一样也不肯还给我。"
+ goh_outcome.huaguo_monkeys_lose.a:0 "我的钱袋！"
 
  goh.1305.t:0 "鬼门关"
  goh.1305.desc:0 "丰都的鬼门关只是一座门，嵌在临河的山坡里，黑漆与旧铁。活人不走这道门。但今晚它开着，里面吹出一阵冷风，带着香火和泥土的气味，还有许多人低语的声音。两边各站着一名守卫，一个牛头，一个马面。他们看看我，又互相看看，让开了。"

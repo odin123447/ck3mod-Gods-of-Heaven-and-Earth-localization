@@ -257,7 +257,7 @@
  goh.1460.c:0 "给神社出钱，在水池里做个温和点的仪式。"
  goh.1460.c.flavor:0 "诸神不会介意的。大概吧。"
  goh_outcome.misogi_night_win:0 "水像塌下来的屋顶砸在我身上，头一个时辰我满脑子只剩下冷。后来我什么都不想了。天亮时山伏把我领出水池，我浑身发抖，空空荡荡，干干净净；森林看上去像是我从未见过的一般。"
- goh_outcome.misogi_night_win.a:0 "干净了。"
+ goh_outcome.misogi_night_win.a:0 "我感觉自己焕然一新。"
  goh_outcome.misogi_night_lose:0 "水像塌下来的屋顶一样砸在我身上，还没到午夜，它就把我拍进水池里两次。第三次，山伏把我拖了出来。“明年吧，”他和气地说，一边用毯子把我裹起来，“瀑布还会在这儿等着。”"
  goh_outcome.misogi_night_lose.a:0 "我会回来的。"
  goh_outcome.misogi_rite_win:0 "他诵经，我也诵经；他呼吸，我也呼吸；他撒盐，我也撒盐。瀑布浇在我身上，仪式进行到某一刻，冷便不再要紧。结束时他点了点头。“诸神现在会见你了。”"

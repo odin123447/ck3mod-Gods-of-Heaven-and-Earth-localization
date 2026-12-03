@@ -2,9 +2,9 @@
  # v1.0.84, 用户设计：神圣孕育游戏规则
  rule_goh_divine_pregnancies:0 "天地诸神：神圣孕育"
  setting_goh_divine_pregnancies_normal:0 "正常神圣孕育"
- setting_goh_divine_pregnancies_normal_desc:0 "女神和次级神祇像凡人一样怀孩子，但她们的孕期绝对不会出岔子。使用此模组自带的怀孕事件。"
+ setting_goh_divine_pregnancies_normal_desc:0 "女神怀孕生子和凡人一样，经由本模组自己的怀孕事件，而且不会出任何意外。"
  setting_goh_divine_pregnancies_protected:0 "保护模式"
- setting_goh_divine_pregnancies_protected_desc:0 "女神和次级神祇不会触发任何孕期事件：她们怀神子九个月，然后直接分娩。海伦、克吕泰涅斯特拉、克利奥帕特拉以及女性玩家则是正常怀孕。\n\n#warning 如果你加了其他修改怀孕机制的模组，用这个模式可以避免冲突。请把那些模组的加载顺序排在这个模组之后。#!"
+ setting_goh_divine_pregnancies_protected_desc:0 "女神跳过怀孕事件，九个月后直接生产。凡人女性不受影响。\n\n#warning 如果有其他模组改动了怀孕系统，请选这一项，并把那个模组排在本模组之后加载。#！"
  trait_goh_with_divine_child:0 "怀有神子"
  trait_goh_with_divine_child_desc:0 "该角色正怀着神子，九个月后就会生下来。"
  trait_goh_with_divine_child_character_desc:0 "[ROOT.Char.GetFirstNamePossessive]的孩子将在九个月后出生。"
